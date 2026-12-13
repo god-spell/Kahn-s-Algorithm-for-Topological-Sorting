@@ -3,7 +3,7 @@
 
 #define MAX 100
 
-typedef struct grafo Grafo;   // tipo opaco, igual ao Pilha e ao Fila
+typedef struct grafo Grafo;   
 
 Grafo* cria_Grafo(int V);
 void   libera_Grafo(Grafo* g);

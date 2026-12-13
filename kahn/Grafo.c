@@ -4,7 +4,7 @@
 
 struct grafo {
     int V;
-    int adj[MAX][MAX];   // adj[u][v] == 1 significa: u vem antes de v
+    int adj[MAX][MAX];   
 };
 
 Grafo* cria_Grafo(int V) {
@@ -46,14 +46,13 @@ void imprime_Grafo(Grafo* g) {
 int tamanho_Grafo(Grafo* g) {
     if (g == NULL)
         return -1;
-    return g->V; /* é o número de vértices */
+    return g->V; 
 }
 
 int tem_aresta(Grafo* g, int u, int v) {
     if (g == NULL)
         return 0;
-    if (u <0 || u >= g->V || v < 0 || v >= g->V) /* garantir que nada haja de errado :)*/ 
-    /*pensei em impedir u == v, mas talvez seja útil para mencionar o ciclo né? vamos ver*/
+    if (u <0 || u >= g->V || v < 0 || v >= g->V) 
         return 0;
     return g->adj[u][v];
 }
